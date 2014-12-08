@@ -84,20 +84,16 @@ Somit kann ich z.B. vom Handy aus die Türsprechanlage anrufen und "hören" was 
     username = 621
     password = raspberry
     realm = fritz.box
-    dialtone = /home/pi/DoorPi/doorpi/media/ShortDialTone.wav
     
     [DTMF]
-    ; "dtmf signal" = out:[output_key],[start_value],[end_value],[timeout]
     "#" = out:0,1,0,3
     "**1#" = restart
     "**2#" = reboot
     
     [InputPins]
-    ; singlecall_pin = call:[phonenumber] # make a call to this number
     0 = call:**612
     1 = call:**613
     2 = call:**611
-    ; break_pin = break # break watching inputkeys and stop doorpi
     3 = break
     
     [OutputPins]
@@ -105,8 +101,10 @@ Somit kann ich z.B. vom Handy aus die Türsprechanlage anrufen und "hören" was 
     7 = is_alive_led
     
     [DoorPi]
-    ; is_alive_led = blink led for "system is still working"
     is_alive_led = 7
+    dialtone = /home/pi/DoorPi/doorpi/media/ShortDialTone.wav
+    records = /home/pi/DoorPi/records/%Y-%m-%d_%H-%M-%S.wav
+    record_while_dialing = false
     
     [AdminNumbers]
     **612 = active
