@@ -28,13 +28,15 @@ Der Domänenname des SIP-Servers.
 Mit Hilfe von DTMF (Mehrfrequenzwahlverfahren) ist es möglich, während eines Gespräches Aktionen auszulösen. Beispiel:
 An der Türsprechanlage drückt jemand den Klingelknopf. Darauf hin klingelt das Telefon und beim Abheben wird eine Gesprächsverbindung zwischen Türsprechanlage und Telefon hergestellt. Wenn jetzt am Telefon die Taste # gedrückt wird, soll der automatische Türöffner betätigt werden. Das Drücken der Taste # wird mittels DTMF realisiert und von DoorPi ausgewertet.
 
-Ein Parameter sollte nicht in anderen Parametern vorkommen. Wenn z.B. # zum Öffnen der Tür genutzt wird, sollten die anderen Parameter keine # enthalten (z.B. *#01# wird dann zweimal den Türöffner betätigen)
+Ein Parameter sollte nicht in anderen Parametern vorkommen. Wenn z.B. # zum Öffnen der Tür genutzt wird, sollten die anderen Parameter keine # enthalten (z.B. *#01# wird dann zweimal den Türöffner betätigen).
 
 Es gibt folgende Konfigurationsmöglichkeiten:
 #### _restart_
 Starte den Dienst DoorPi neu ('sudo /etc/init.d/doorpi restart').
+Beispiel **732668* steht für T9-Schreibweise von **restart*
 #### _reboot_
 Starte den Server neu ('sudo reboot')
+Beispiel **7378278* steht für T9-Schreibweise von **reboot*
 #### _out:[output_key],[start_value],[end_value],[timeout]_
 Die letzte Konfigurationsmöglichkeit ist z.B. für den Türöffner geeignet. Mit der Zeile:
 "#" = out:6,1,0,3
@@ -61,7 +63,7 @@ Leer lassen damit kein Ton abgespielt wird.
 Beliebigen gültigen Pfad zu einer Datei eintragen, die als Wählton genutzt wird. Wenn diese Datei nicht existiert, wird eine Wählton-Datei erzeugt und genutzt.
 #### _records_
 Ein optionaler Parameter zu einem gültigen Dateinamen, unter dem die Gespräche aufgezeichnet werden.
-Ist der Parameter leer, werden keine Gespräche aufgezeichnet.
+Wenn der Parameter leer ist, werden keine Gespräche aufgezeichnet.
 Der Parameter wird zur Erstellung der Record-Datei mit strftime geparst und kann somit z.B. folgende Platzhalter enthalten:
 - %Y - Jahr vierstellig
 - %m - Monat zweistellig
@@ -70,10 +72,12 @@ Der Parameter wird zur Erstellung der Record-Datei mit strftime geparst und kann
 - %M - Minute zweistellig
 - %S - Sekunde zweistellig
 
+Zusätzlich gibt es den Platzhalter %LastKey%, der durch die Pin-Nummer ersetzt wird, die gedrückt wurde. So lässt sich erkennen, wann wo geklingt wurde. Zusätzlich sind diese Angaben natürlich auch in der Log-Datei zu finden.
+
 Mehr Platzhalter unter:
 https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior
 #### _record_while_dialing_
-Ein optionaler Parameter der True oder False annehmen kann. Bei True wird die Aufnahme von records bereits mit dem Drücken der Klingeltaste gestartet. Bei False wird erst begonnen, wenn das Gespräch hergestellt wurde.
+Ein optionaler Parameter der true oder false annehmen kann. Bei true wird die Aufnahme von records bereits mit dem Drücken der Klingeltaste gestartet. Bei False wird erst begonnen, wenn das Gespräch hergestellt wurde. Beides natürlich nur, wenn records überhaupt gesetzt ist.
 ### [AdminNumbers]
 Unter AdminNumbers sind Telefonnummern ausgeführt, die den DoorPi anrufen können. DoorPi kann im SIP-Server eine Telefonnummer zugewiesen werden, die entweder von intern oder von extern angerufen werden kann.
 Nur Telefonnummern, die hier aufgelistet sind und den Wert "activ" haben, werden auch wirklich durchgestellt. Alle anderen Nummern werden abgewiesen.
@@ -81,36 +85,5 @@ Somit kann ich z.B. vom Handy aus die Türsprechanlage anrufen und "hören" was 
 
 ## Beispieldatei
 
-    [SIP-Phone]
-    sipphonetyp = pjsua
-    server = 192.168.178.1
-    username = 621
-    password = raspberry
-    realm = fritz.box
-    
-    [DTMF]
-    "#" = out:0,1,0,3
-    "**7378278*" = restart
-    ; 7378278 is restart at Dialpad in T9-Style
-    "**732668*" = reboot
-    ; 732668 is reboot at Dialpad in T9-Style
-    
-    [InputPins]
-    0 = call:**612
-    1 = call:**613
-    2 = call:**611
-    3 = break
-    
-    [OutputPins]
-    0 = open_door 0
-    7 = is_alive_led
-    
-    [DoorPi]
-    is_alive_led = 7
-    dialtone = /home/pi/DoorPi/doorpi/media/ShortDialTone.wav
-    records = /home/pi/DoorPi/records/%Y-%m-%d_%H-%M-%S.wav
-    record_while_dialing = false
-    
-    [AdminNumbers]
-    **612 = active
-    **613 = active
+Ein immer aktuelles Beispiel ist hier zu finden:
+https://github.com/motom001/DoorPi/blob/master/conf/doorpi.cfg
