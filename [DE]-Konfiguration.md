@@ -87,8 +87,10 @@ Somit kann ich z.B. vom Handy aus die Türsprechanlage anrufen und "hören" was 
     
     [DTMF]
     "#" = out:0,1,0,3
-    "**1#" = restart
-    "**2#" = reboot
+    "*#7378278#" = restart
+    ; 7378278 is restart at Dialpad in T9-Style
+    "*#732668#" = reboot
+    ; 732668 is reboot at Dialpad in T9-Style
     
     [InputPins]
     0 = call:**612
