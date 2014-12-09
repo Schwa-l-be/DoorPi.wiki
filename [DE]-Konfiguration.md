@@ -33,10 +33,10 @@ Ein Parameter sollte nicht in anderen Parametern vorkommen. Wenn z.B. # zum Öff
 Es gibt folgende Konfigurationsmöglichkeiten:
 #### _restart_
 Starte den Dienst DoorPi neu ('sudo /etc/init.d/doorpi restart').
-Beispiel **732668* steht für T9-Schreibweise von **restart*
+Beispiel **7378278* steht für T9-Schreibweise von **restart*
 #### _reboot_
 Starte den Server neu ('sudo reboot')
-Beispiel **7378278* steht für T9-Schreibweise von **reboot*
+Beispiel **732668* steht für T9-Schreibweise von **reboot*
 #### _out:[output_key],[start_value],[end_value],[timeout]_
 Die letzte Konfigurationsmöglichkeit ist z.B. für den Türöffner geeignet. Mit der Zeile:
 "#" = out:6,1,0,3
