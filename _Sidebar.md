@@ -1,1 +1,4 @@
-Sidebar
+[Deutsch]
+* Installation
+* Konfiguration
+* * SIP-Phone
