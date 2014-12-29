@@ -28,7 +28,7 @@ the script does the following:
 4. deactivated internal Raspberry Pi sound card
 5. reboot system
 
-**_!Don't use NOOBS as operating-system - use really raspdebian!_**
+**_!Don't use NOOBS as operating-system - use really raspbian!_**
 
 ### Install dependencies
 
