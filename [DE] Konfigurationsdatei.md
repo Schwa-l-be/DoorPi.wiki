@@ -98,6 +98,8 @@ Die letzte Konfigurationsmöglichkeit ist z.B. für den Türöffner geeignet. Mi
 wird folgendes erreicht: Warte auf DTMF # und steuere Output-Pin 6 von Wert 1 auf Wert 0 und warte dazwischen 3 Sekunden. Es wird also der elektrische Türöffner für 3 Sekunden betätigt.
 ## [InputPins]
 Welche Tasten gibt es und welche Funktion haben diese. Die Inputpins werden beim Start von DoorPi geprüft. Wenn eine Abfrage des Status nicht möglich ist (z.B. Fehlkonfiguration von GPIO oder außerhalb des Bereiches bei PiFace) wird DoorPi mit einer Fehlermeldung beendet. 
+Für PiFace gibt es InputPins 0 bis 7.
+Für GPIO müssen die Pins eingetragen werden, z.B. Pin 11 ist GPIO 17. Also muss auch die 11 eingetragen werden.
 Es gibt als Parameter:
 ### break
 Stoppt DoorPi (egal ob als Anwendung oder als Dienst)
