@@ -18,30 +18,6 @@ follow the instructions from http://www.raspbian.org/ to install basic image
 
 ### Prepare System
 
-follow the instructions from https://github.com/mpodroid/door-berry/blob/master/doorberry.prepare
+https://github.com/motom001/DoorPi/tree/master/docs/install
 
-the script does the following:
-
-1. Update the existing applications
-2. update firmware with script rpi-update (http://goo.gl/1BOfJ)
-3. set USB from 2.0 to 1.1 (more stable and prevent further problems)
-4. deactivated internal Raspberry Pi sound card
-5. reboot system
-
-**_!Don't use NOOBS as operating-system - use really raspbian!_**
-
-### Install dependencies
-
-follow the instructions from https://github.com/mpodroid/door-berry/blob/master/doorberry.install-dep
-
-for my own project: i don't need to install asterisk and removed it from list (line 4)
-
-### (optional) Install service
-
-follow instructions from https://github.com/motom001/DoorPi/blob/master/docs/install/DoorPi.install
-
-_maybe you have to edit:_
-
-1. edit path @ line 22 in /docs/service/doorpi (https://github.com/motom001/DoorPi/blob/master/docs/service/doorpi)
-2. the source path @ line 4 in /docs/install/DoorPi.install (https://github.com/motom001/DoorPi/blob/master/docs/service/doorpi)
-
+http://raspberrypi.roxxs.org/EPSPi/html/
