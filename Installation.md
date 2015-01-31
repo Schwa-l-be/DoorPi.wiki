@@ -16,8 +16,7 @@
 
 follow the instructions from http://www.raspbian.org/ to install basic image
 
-### Prepare System
-
-https://github.com/motom001/DoorPi/tree/master/docs/install
+### Prepare System && Install Dependencies && Install DoorPi
 
 http://raspberrypi.roxxs.org/EPSPi/html/
+http://raspberrypi.roxxs.org/EPSPi/EPSPi.sh
