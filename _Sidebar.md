@@ -1,5 +1,5 @@
 [Deutsch]
-* Installation [DE](https://github.com/motom001/DoorPi/wiki/Installation-DE)
+* Installation [DE](https://github.com/Schwa-l-be/DoorPi/wiki/Installation-DE)
 * Konfigurationsdatei [DE](https://github.com/motom001/DoorPi/wiki/%5BDE%5D-Konfigurationsdatei/)
 
 [Englisch]
