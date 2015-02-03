@@ -9,7 +9,7 @@
 1. Ladet euch die aktuelles Version von der Seite: [raspberrypi.org](http://downloads.raspberrypi.org/raspbian_latest)
 2. Folgt den Installationsanweisungen unter: [raspberrypi.org image installation](http://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 3. Setzt die Karte in euren Pi ein und startet diesen.
-4. Nun ist euer Pi soweit betriebsbereit. Zusätzliche Konfigurationsmöglichkeiten mittels raspi-config könnte ihr [HIER](http://raspberrycenter.de/handbuch/grundinstallation-raspi-config) nachlesen.
+4. Nun ist euer Pi soweit betriebsbereit. Zusätzliche Konfigurationsmöglichkeiten mittels raspi-config könnte ihr [HIER](http://raspberrycenter.de/handbuch/grundinstallation-raspi-config) nachlesen. (Falls ihr eine SD-Karte mit mehr als 4GB habt sollte ihr das Dateisystem vergrößern)
 
 ### Installation von DoorPi
 1. Kopiert euch am besten die [DoorPI.sh](http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh) in euer Home-Verzeichnis unter /home/pi/..
