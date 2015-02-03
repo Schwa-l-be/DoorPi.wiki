@@ -1,16 +1,16 @@
-# Benötigte Bauteile:
+## Benötigte Bauteile:
 1. Raspberry Pi
 2. Soundkarte wie diese: USB 2.0 Headtset-Adapter (http://www.conrad.de/ce/de/product/872300)
 3. SD-Karte 16GB Class 10 (Der Speicherbedarf richtet sich nach dem was ihr installiert. Soll nur DoorPi laufen oder auch noch andere Ding. Mindestens jedoch 4GB. Class 10 beschreibt die Lese- und Schreibgeschwindigkeit, welche möglichst hoch sein sollte; http://www.conrad.de/ce/de/product/284241)
 
-# Installation der Software
-## Installation des Betriebssystems Raspbian
+## Installation der Software
+### Installation des Betriebssystems Raspbian
 1. Ladet euch die aktuelles Version von der Seite: [raspberrypi.org](http://downloads.raspberrypi.org/raspbian_latest)
 2. Folgt den Installationsanweisungen unter: [raspberrypi.org image installation](http://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 3. Setzt die Karte in euren Pi ein und startet diesen.
 4. Nun ist euer Pi soweit betriebsbereit. Zusätzliche Konfigurationsmöglichkeiten mittels raspi-config könnte ihr [HIER](http://raspberrycenter.de/handbuch/grundinstallation-raspi-config) nachlesen.
 
-## Installation von DoorPi
+### Installation von DoorPi
 1. Kopiert euch am besten die [DoorPI.sh](http://raspberrypi.roxxs.org/EPSPi/packs/DoorPI.sh) in euer Home-Verzeichnis unter /home/pi/..
 2. Jetzt führt ihr sie mittels `sudo ./home/pi/DoorPI.sh` aus.
 3. Wartet ab bis die Installation beendet ist. Dies kann einige Zeit in Anspruch nehmen.
